@@ -1,0 +1,66 @@
+# CLion specific
+.idea/
+*.iml
+cmake-build-*/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+CTestTestfile.cmake
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.lai
+
+# Compiled static libraries
+*.lib
+*.a
+*.la
+
+# Compiled dynamic libraries
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.mod
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.VSCode
+*.vscode/
